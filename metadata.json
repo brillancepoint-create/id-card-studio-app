@@ -1,0 +1,6 @@
+{
+  "name": "Brilliance Point ID Studio",
+  "description": "Portrait CR80 student ID card designer, photo background studio, bulk CSV importer, and 9-up A4 print sheet generator for Brilliance Point.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
